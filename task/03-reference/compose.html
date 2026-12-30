@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>发帖 · 社区论坛 · Visual Coding 网站开发 · 中等 · 苔檐羽讯</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="compose">
+<header class="site-header">
+  <a class="brand" href="index.html">苔檐羽讯</a>
+  <nav class="site-nav">
+    <a class="nav-link" href="index.html">版块列表</a>
+    <a class="nav-link" href="compose.html" aria-current="page">发帖</a>
+    <a class="nav-link" href="mine.html">我的帖子</a>
+  </nav>
+</header>
+<main class="page">
+  <h1 class="page-title">发帖</h1>
+  <form class="compose-form" id="compose-form" novalidate>
+    <label class="field-label" for="post-title">标题</label>
+    <input class="text-input" id="post-title" name="title" type="text" autocomplete="off">
+    <label class="field-label" for="post-board">版块</label>
+    <select class="select-input" id="post-board" name="board">
+      <option value="">请选择版块</option>
+    </select>
+    <fieldset class="tag-field">
+      <legend>标签（1–3 个）</legend>
+      <ul class="tag-filter" id="post-tags"></ul>
+      <p class="meta tag-count" id="tag-count">已选 0 / 3</p>
+    </fieldset>
+    <label class="field-label" for="post-body">正文</label>
+    <textarea class="area-input" id="post-body" rows="6"></textarea>
+    <p class="form-error" id="compose-error" hidden></p>
+    <button type="submit" class="btn">发布</button>
+  </form>
+</main>
+<footer class="site-footer">
+  <p class="meta">苔檐羽讯 · 城市观鸟爱好者社区 · 场景：社区论坛 · 题型：Visual Coding 网站开发 · 难度：中等</p>
+</footer>
+<script src="assets/threads.js"></script>
+<script src="assets/post.js"></script>
+</body>
+</html>

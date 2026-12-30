@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>帖子详情 · 社区论坛 · Visual Coding 网站开发 · 中等 · 苔檐羽讯</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="thread">
+<header class="site-header">
+  <a class="brand" href="index.html">苔檐羽讯</a>
+  <nav class="site-nav">
+    <a class="nav-link" href="index.html" aria-current="page">版块列表</a>
+    <a class="nav-link" href="compose.html">发帖</a>
+    <a class="nav-link" href="mine.html">我的帖子</a>
+  </nav>
+</header>
+<main class="page">
+  <p class="crumb"><a href="index.html">版块列表</a> › <span id="crumb-board"></span> › <span id="crumb-id"></span></p>
+  <p class="notice" id="thread-notice" hidden></p>
+  <article class="thread-head">
+    <h1 class="page-title" id="thread-title"></h1>
+    <p class="meta thread-meta"><span class="thread-board" id="thread-board"></span> · 楼主 <span class="thread-author" id="thread-author"></span> · <span class="thread-time" id="thread-time"></span> · <span class="thread-floors" id="thread-floors"></span></p>
+    <ul class="tag-list" id="thread-tags"></ul>
+  </article>
+  <section class="floors">
+    <h2 class="section-title">楼层</h2>
+    <ul class="floor-list" id="floor-list"></ul>
+  </section>
+  <section class="reply">
+    <h2 class="section-title">回复</h2>
+    <form id="reply-form" novalidate>
+      <div class="quote-box" id="quote-box" hidden>
+        <span class="quote-text" id="quote-text"></span>
+        <button type="button" class="btn-quote" id="quote-cancel">取消引用</button>
+      </div>
+      <label class="field-label" for="reply-body">回复正文</label>
+      <textarea class="area-input" id="reply-body" rows="3"></textarea>
+      <p class="form-error" id="reply-error" hidden></p>
+      <button type="submit" class="btn">提交回复</button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer">
+  <p class="meta">苔檐羽讯 · 城市观鸟爱好者社区 · 场景：社区论坛 · Visual Coding 网站开发 · 难度：中等</p>
+</footer>
+<script src="assets/threads.js"></script>
+<script src="assets/post.js"></script>
+</body>
+</html>

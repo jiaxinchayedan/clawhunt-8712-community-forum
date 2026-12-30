@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="参考图 版块列表">
+<rect width="1280" height="720" fill="#f4f1e6"/>
+<rect x="0" y="0" width="1280" height="64" fill="#fcfbf6"/>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#d9d3c1" stroke-width="2"/>
+<text x="40" y="41" font-size="20" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">苔檐羽讯</text>
+<text x="900" y="41" font-size="16" fill="#2e6b4f" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">版块列表</text>
+<rect x="900" y="52" width="64" height="3" fill="#2e6b4f"/>
+<text x="1010" y="41" font-size="16" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">发帖</text>
+<text x="1110" y="41" font-size="16" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">我的帖子</text>
+<rect x="40" y="92" width="220" height="560" rx="8" fill="#fcfbf6" stroke="#d9d3c1" stroke-width="2"/>
+<text x="60" y="128" font-size="16" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">版块</text>
+<rect x="56" y="142" width="188" height="30" rx="6" fill="#2e6b4f" fill-opacity="0.14"/>
+<text x="68" y="163" font-size="14" fill="#2e6b4f" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">全部　20</text>
+<text x="68" y="190" font-size="14" fill="#1e2a24" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">城郊湿地　5</text>
+<text x="68" y="224" font-size="14" fill="#1e2a24" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">公园绿地　6</text>
+<text x="68" y="258" font-size="14" fill="#1e2a24" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">阳台喂鸟　4</text>
+<text x="68" y="292" font-size="14" fill="#1e2a24" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">器材与记录　5</text>
+<line x1="56" y1="316" x2="244" y2="316" stroke="#d9d3c1" stroke-width="1"/>
+<text x="60" y="344" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">点版块或标签筛选</text>
+<text x="300" y="116" font-size="14" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">标签</text>
+<rect x="348" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="372.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">水鸟</text>
+<rect x="406" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="430.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">迁徙</text>
+<rect x="464" y="98" width="62" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="495.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">求鉴定</text>
+<rect x="536" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="560.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">夜观</text>
+<rect x="594" y="98" width="62" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="625.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">记录贴</text>
+<rect x="666" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="690.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">越冬</text>
+<rect x="724" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="748.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">留鸟</text>
+<rect x="782" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="806.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">育雏</text>
+<rect x="840" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="864.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">猛禽</text>
+<rect x="898" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="922.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">喂食</text>
+<rect x="956" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="980.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">求助</text>
+<rect x="1014" y="98" width="48" height="26" rx="13" fill="#c2761c" fill-opacity="0.18"/>
+<text x="1038.0" y="116" font-size="13" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">器材</text>
+<text x="300" y="152" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">共 20 个主题</text>
+<rect x="300" y="172" width="940" height="96" rx="8" fill="#fcfbf6" stroke="#d9d3c1" stroke-width="2"/>
+<rect x="316" y="184" width="120" height="72" rx="4" fill="#2e6b4f" fill-opacity="0.16"/>
+<text x="376" y="226" font-size="13" fill="#5c6a62" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">配图</text>
+<text x="456" y="208" font-size="18" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">芦汀湿地今早的鸻鹬小群</text>
+<text x="456" y="230" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">城郊湿地 · 苇风 · 2026-11-02 06:40 · 3 层</text>
+<rect x="456" y="238" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="479.0" y="252" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">水鸟</text>
+<rect x="510" y="238" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="533.0" y="252" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">迁徙</text>
+<rect x="300" y="280" width="940" height="96" rx="8" fill="#fcfbf6" stroke="#d9d3c1" stroke-width="2"/>
+<rect x="316" y="292" width="120" height="72" rx="4" fill="#2e6b4f" fill-opacity="0.16"/>
+<text x="376" y="334" font-size="13" fill="#5c6a62" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">配图</text>
+<text x="456" y="316" font-size="18" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">东岸河口那只一直站着不飞的大鸟</text>
+<text x="456" y="338" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">城郊湿地 · 白眉 · 2026-11-05 07:15 · 3 层</text>
+<rect x="456" y="346" width="59" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="485.5" y="360" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">求鉴定</text>
+<rect x="523" y="346" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="546.0" y="360" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">水鸟</text>
+<rect x="300" y="388" width="940" height="96" rx="8" fill="#fcfbf6" stroke="#d9d3c1" stroke-width="2"/>
+<rect x="316" y="400" width="120" height="72" rx="4" fill="#2e6b4f" fill-opacity="0.16"/>
+<text x="376" y="442" font-size="13" fill="#5c6a62" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">配图</text>
+<text x="456" y="424" font-size="18" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">苔石滩夜观记录：三种鹭和一只秧鸡</text>
+<text x="456" y="446" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">城郊湿地 · 夜鹭守望 · 2026-11-08 21:20 · 3 层</text>
+<rect x="456" y="454" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="479.0" y="468" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">夜观</text>
+<rect x="510" y="454" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="533.0" y="468" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">水鸟</text>
+<rect x="564" y="454" width="59" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="593.5" y="468" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">记录贴</text>
+<rect x="300" y="496" width="940" height="96" rx="8" fill="#fcfbf6" stroke="#d9d3c1" stroke-width="2"/>
+<rect x="316" y="508" width="120" height="72" rx="4" fill="#2e6b4f" fill-opacity="0.16"/>
+<text x="376" y="550" font-size="13" fill="#5c6a62" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">配图</text>
+<text x="456" y="532" font-size="18" fill="#1e2a24" font-weight="bold" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">河口涨潮前后的鸟况差别有多大</text>
+<text x="456" y="554" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">城郊湿地 · 观潮 · 2026-11-12 06:10 · 3 层</text>
+<rect x="456" y="562" width="46" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="479.0" y="576" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">水鸟</text>
+<rect x="510" y="562" width="59" height="20" rx="10" fill="#c2761c" fill-opacity="0.18"/>
+<text x="539.5" y="576" font-size="12" fill="#1e2a24" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">记录贴</text>
+<text x="300" y="664" font-size="13" fill="#5c6a62" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">参考图 · 版块列表（设计稿示意，版块数与主题数取自 threads.csv）</text>
+</svg>
